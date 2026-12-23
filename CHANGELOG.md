@@ -2,6 +2,10 @@
 
 Este proyecto sigue [versionado semántico](https://semver.org/lang/es/).
 
+## 1.4.1 · 2026-12-23
+
+- Seguridad: se fuerza `unzipper` 0.12.5 dentro de `exceljs` (Zip Slip). El conector no usaba la parte afectada, así que no cambia nada en el uso.
+
 ## 1.4.0 · 2026-11-24
 
 - **Modo privado**, activado por defecto, para ayudar a cumplir la LOPDGDD y el RGPD: el modelo de IA ve a cada alumno con un código (A01, A02…) en lugar de su nombre y no recibe NIA ni el texto de las observaciones. La tabla de códigos solo vive en la memoria del ordenador. Se desactiva con el ajuste *Modo privado* de Claude Desktop o `EDUCA_PRIVATE_MODE=0`.
